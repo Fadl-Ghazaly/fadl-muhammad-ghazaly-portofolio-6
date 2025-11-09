@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Blog Pribadi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header>
+        <nav>
+            <div class="logo">fadlcollection</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="modeToggle">🌙</button></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Halo, Saya Fadl!</h1>
+            <p>Seorang Programmer Pemula yang Kreatif</p>
+            <a href="#about" class="btn">Lihat Tentang Saya</a>
+            <div class="hero-cards">
+                <div class="highlight-card">
+                    <h3>HTML & CSS</h3>
+                    <p>Membangun struktur website yang rapi dan modern.</p>
+                </div>
+                <div class="highlight-card">
+                    <h3>JavaScript</h3>
+                    <p>Menambahkan interaktivitas dan animasi pada web.</p>
+                </div>
+                <div class="highlight-card">
+                    <h3>Proyek</h3>
+                    <p>Mengembangkan mini-project kreatif untuk belajar.</p>
+                </div>
+            </div>
+            <div class="scroll-down"><span></span></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>Tentang Saya</h2>
+        <p>Saya seorang programmer pemula yang tertarik membuat website modern dan interaktif menggunakan HTML, CSS, dan JavaScript. Saya senang belajar konsep baru dan terus meningkatkan kemampuan saya.</p>
+        <ul class="skills">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Responsive Design</li>
+            <li>Animation</li>
+        </ul>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog" id="blog">
+        <h2>Blog & Proyek</h2>
+        <div class="filter">
+            <button class="active" data-category="all">Semua</button>
+            <button data-category="web">Web</button>
+            <button data-category="project">Project</button>
+        </div>
+        <div class="blog-cards">
+            <div class="card" data-category="web">
+                <div class="card-img" style="background-image:url('https://source.unsplash.com/400x200/?code');"></div>
+                <h3>Website Portfolio</h3>
+                <p>Membuat website portofolio sederhana dengan HTML dan CSS.</p>
+                <a href="#">Lihat Proyek</a>
+            </div>
+            <div class="card" data-category="project">
+                <div class="card-img" style="background-image:url('https://source.unsplash.com/400x200/?project');"></div>
+                <h3>Mini Project JS</h3>
+                <p>Membuat proyek interaktif sederhana menggunakan JavaScript.</p>
+                <a href="#">Lihat Proyek</a>
+            </div>
+            <div class="card" data-category="project">
+                <div class="card-img" style="background-image:url('https://source.unsplash.com/400x200/?website');"></div>
+                <h3>Mini Project CSS</h3>
+                <p>Membuat proyek interaktif sederhana menggunakan CSS.</p>
+                <a href="#">Lihat Proyek</a>
+            </div>
+            <div class="card" data-category="web">
+                <div class="card-img" style="background-image:url('https://source.unsplash.com/400x200/?website');"></div>
+                <h3>Responsive Design</h3>
+                <p>Mempelajari layout responsive agar tampilan web bagus di semua device.</p>
+                <a href="#">Lihat Proyek</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Kontak</h2>
+        <p>Hubungi saya melalui form di bawah ini:</p>
+        <form id="contactForm">
+            <input type="text" placeholder="Nama" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Pesan" rows="5" required></textarea>
+            <button type="submit">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Fadl Muhammad Ghazaly. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
